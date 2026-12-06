@@ -7,6 +7,12 @@ Conveniently Leverage Let&apos;s Encrypt to Secure Your Infrastructure
 https://www.certwarden.com/
 
 
+## Clanker Notice
+Production code is written by me, a human. However, AI is now being used for
+writing and validating some tests. The test code is all reviewed by me, a human,
+before it is accepted.
+
+
 ## Download
 Binary Releases
 
