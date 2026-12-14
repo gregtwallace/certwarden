@@ -1,5 +1,36 @@
 # Cert Warden Changelog
 
+## [v0.32.0] - 2026-12-14
+
+We're living in the future now! The first post quantum algorithm has been
+added: ML-DSA-44. There is support both for account keys and CSR signing.
+
+This release also reworks ACME nonce and directory management and adds testing to
+both.
+
+## Added
+- Add ML-DSA-44 support.
+- Add `-race` flag to backend test job.
+- Add `gopls` CI job on the backend.
+
+## Fixed
+- Several frontend and backend dependency updates via build bot.
+- Add missing error check in log handler.
+- Fix docker health check.
+- Fixed minor logic error in backend ring buffer.
+- Fix missing rows.Err() checks.
+
+## Changed
+- ACME directories now refresh as needed. The directory is cached for 15 minutes
+  and is only fetched again after expiration and when called upon, as opposed
+  to a static job every 24 hours.
+- Update Vite to latest version.
+- Make smaller chunks in frontend build.
+- Update frontend config to rolldown (from rollup).
+- Update acme.sh to 3.1.7.
+- Modernize some code based on gopls feedback.
+
+
 ## [v0.31.0] - 2026-11-01
 
 Lots of work went into this release. Most of it isn't user facing, but the
